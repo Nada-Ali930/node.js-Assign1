@@ -1,0 +1,55 @@
+part2 Essay Questions
+
+1]
+
+ForEach:
+Works on arrays, cannot use break/continue, doesn’t work well with async/await.
+Use when: You just want to run a simple function on each element.
+
+for...of:
+Works on any iterable, supports break/continue, works perfectly with async/await.
+Use when: You need control over the loop or need to use await.
+
+2]
+
+ Hoisting is the process of moving variables to the top of their scope or file.
+ If a variable is declared with var, it is hoisted to the top of the scope and given an initial value of undefined.
+ If a variable is declared with let or const, it is hoisted but does not get an initial value.
+ TDZ (Temporal Dead Zone) is the time between the start of the scope and the point where the variable is declared, during which accessing the variable will throw a ReferenceError
+
+console.log(x)  //undefined
+var x=3;
+
+console.log(y)  //ReferenceError: Cannot access 'y' before initialization
+let y =3
+
+console.log(y)  //ReferenceError: Cannot access 'z' before initialization
+const z =3
+
+3]
+
+== abstract equality =>compare value
+=== strict equality => compare value & data type
+console.log(2=='2');  //true
+console.log(2==='2');  //false
+
+4]
+try-catch=>
+
+How it works:
+Code inside try runs normally. If an error happens, execution jumps to catch where the error is handled.
+
+Importance in async:
+Asynchronous code (like await fetch()) can throw errors that won’t be caught automatically.
+try-catch prevents crashes and lets you handle async errors safely.
+
+5]
+
+type conversion:when you manually convert a value from one type to another
+type coercion:when js automatically converts a value from one type to another during an operation
+
+ let type_conversion = Number('123')
+ console.log(type_conversion);
+
+ let type_coercion = '5' -2
+ console.log(type_coercion);
